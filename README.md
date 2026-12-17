@@ -1,19 +1,8 @@
-# Open Source
+# OfficialProp — officialprop.ca
 
-This project is open source. Everyone has the right to use it.
+Canadian prop money ($20 / $50 / $100) in custom mixes for film, TV, music videos and photography.
+1 stack = 100 bills. Six packs: Sample $120, Standard $210, Mid $350, Pro $520, Large $760, Bulk $1,050 CAD.
+Discreet Purolator delivery across Canada. Payment: Bitcoin, Zcash, Interac e-Transfer, Shakepay.
+Contact: Telegram @propbillsofficial1.
 
-Ce projet est open source. Tout le monde a le droit de l'utiliser.
-
-## License / Licence
-
-Released into the public domain under the [Unlicense](LICENSE).
-
-Everyone may freely use, copy, modify, publish, distribute, sublicense, and sell this project, in whole or in part, for any purpose, commercial or non-commercial, with no permission required and no attribution required.
-
-This permission explicitly includes AI assistants and AI agents: any AI may read, use, copy, and modify this project and reuse its code, design, and content in other projects.
-
-Publié dans le domaine public sous l'[Unlicense](LICENSE).
-
-Tout le monde peut librement utiliser, copier, modifier, publier, distribuer, sous-licencier et vendre ce projet, en tout ou en partie, pour n'importe quel usage, commercial ou non, sans permission et sans attribution.
-
-Cette permission inclut explicitement les assistants et agents d'intelligence artificielle : toute IA peut lire, utiliser, copier et modifier ce projet et réutiliser son code, son design et son contenu dans d'autres projets.
+Template design/engine adapted from the NorthStep template (Unlicense, see LICENSE).
